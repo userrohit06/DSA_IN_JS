@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./6_Trees/2_BInary_Tree/10_SymmetricTree/public/fonts/fa-solid-600.ttf"],
+      "args": ["./6_Trees/2_BInary_Tree/10_SymmetricTree/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
